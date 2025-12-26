@@ -1,0 +1,19 @@
+name: dcf-valuation
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10              # Versión estable recomendada
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyter
+  - ipykernel                # CRUCIAL: Para que el notebook vea este entorno
+  - pip                      # Usamos pip dentro de conda para las librerías de AI
+  - pip:
+    - yfinance               # Datos financieros
+    - python-dotenv          # Variables de entorno (.env)
+    - langchain              # Orquestación de Agentes
+    - langchain-openai       # Conector con OpenAI
+    - langchain-community    # Herramientas extra
+    - pydantic               # Validación de datos
